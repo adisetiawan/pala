@@ -18,6 +18,26 @@ without weakening workspace and task privacy boundaries.
 - Projects have a name, configurable status, optional start and end dates, one
   owner, and one person in charge (PIC). Both are workspace members and may be
   the same person. The owner is accountable; the PIC coordinates execution.
+- A project may have one optional primary Client. Clients are organization
+  owned, organization-admin managed, and never become workspace members or
+  gain implicit project access by being selected for a project.
+- Projects may contain project pricing components for one-time fees, retainers,
+  or subscriptions. Components may reference reusable Products or
+  ServicePlans, but store a snapshot of the name, description, unit, cadence,
+  unit price and currency. Catalog edits and archived versions do not change
+  existing project snapshots.
+- Project totals sum quantity multiplied by unit price. Tax and discount
+  automation is deferred; project currency is explicit and all component
+  currencies must match it.
+- Organizations may create manual invoices and invoice line items for a project.
+  Lines may be free-form or snapshot a project component. Invoice records use
+  Draft, Finalized, Paid and Voided states, organization-unique numbering,
+  issue and due dates, and manually recorded tax, discount or payment data.
+  Payment-provider integration and automatic recurring invoice generation are
+  deferred.
+- Client, Product and ServicePlan deletion is blocked while referenced.
+  Deactivate these records instead, while preserving immutable commercial
+  snapshots on projects and finalized invoices.
 - Tasks have workspace-configurable statuses, a creator, at most one assignee,
   an optional due date, and activity history, including ownership and status
   changes. Provide a small default status set.

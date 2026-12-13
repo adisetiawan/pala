@@ -26,11 +26,13 @@ Tenant privacy and reliable notifications take priority over feature breadth.
   RLS does not replace user- and resource-level authorization.
 - The first release includes accounts, organizations, workspaces, tasks and
   subtasks, dependencies, Markdown notes, projects, a basic calendar, email
-  reminders, and authenticated MCP access. It includes Google and Microsoft
-  sign-in and permits links to external documents.
-- Defer calendar synchronization, richer document integration, invoicing,
-  Telegram, and unofficial WhatsApp notifications. These remain target
-  capabilities, not first-release commitments.
+  reminders, organization-scoped clients, project commercial components and
+  manual invoices, and authenticated MCP access. It includes Google and
+  Microsoft sign-in and permits links to external documents.
+- Defer calendar synchronization, richer document integration, automated
+  invoicing, payment-provider integration, tax-rule automation, Telegram, and
+  unofficial WhatsApp notifications. These remain target capabilities, not
+  first-release commitments.
 - Protect ordinary business data without claiming regulated-data suitability or
   a particular compliance certification.
 
