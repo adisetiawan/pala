@@ -11,10 +11,11 @@ Teams need a simple way to organize tasks, notes, projects, and calendar items
 without weakening workspace and task privacy boundaries.
 
 ## Decision
-- An organization can have multiple public or private workspaces. A project
-  belongs to exactly one workspace; cross-workspace projects are deferred.
-  Tasks may exist without a project. Project tasks and calendar items remain
-  within the project's workspace.
+- An organization can have multiple public or private workspaces. A workspace
+  may contain zero or more projects, and each project belongs to exactly one
+  workspace; cross-workspace projects are deferred. Tasks may exist without a
+  project. Project tasks and calendar items remain within the project's
+  workspace.
 - Projects have a name, configurable status, optional start and end dates, one
   owner, and one person in charge (PIC). Both are workspace members and may be
   the same person. The owner is accountable; the PIC coordinates execution.
