@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/pala-banner.png" alt="Pala banner" width="100%">
+</p>
+
 # Pala
 
 Pala is a planned multi-tenant, web-based productivity tool for small and medium teams. It aims to be simpler than feature-heavy task managers such as ClickUp, and includes a built-in MCP server so AI agents can work with the same data as users.
